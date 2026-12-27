@@ -1,0 +1,29 @@
+MI LECTOR DE INGLÉS 3.2.0 — OCR de subtítulos
+Actualización para GitHub Pages
+
+ANTES DE ACTUALIZAR: desde el lector actual, exporta la copia de seguridad JSON completa de tu vocabulario, biblioteca y academia. No borres los datos del navegador.
+
+INSTALACIÓN
+1. Descomprime el ZIP en tu ordenador.
+2. En la raíz del repositorio GitHub, sube TODOS los archivos extraídos y la carpeta ocr intacta, reemplazando los anteriores. La carpeta ocr debe quedar al mismo nivel que index.html. Si GitHub no acepta arrastrar carpetas, crea la carpeta ocr mediante Add file y sube su contenido dentro.
+3. No subas únicamente el ZIP: GitHub Pages no lo descomprime.
+4. Si necesitas configurar Pages: Settings > Pages > Deploy from a branch > main > /(root).
+5. Espera al despliegue. Abre https://idiomasamorala77-spec.github.io/lectorenglish.github.io/ y recarga.
+6. Comprueba en Vídeos que aparece «Capturar subtítulo». Si la aplicación de la pantalla de inicio del iPad sigue mostrando la anterior, ábrela conectado a internet y recarga; prueba también desde Safari.
+7. Si no aparecen tus datos, restaura la copia JSON desde el lector. No borres almacenamiento del navegador sin una copia comprobada.
+
+OCR DE SUBTÍTULOS
+- Abre un vídeo y pausa en el subtítulo original. Pulsa Capturar / consultar.
+- En el iPad, toma una captura de pantalla (según el modelo) y selecciónala desde Fotos. En ordenador puedes pegar una captura del portapapeles o usar Capturar pantalla si el navegador permite compartir pantalla.
+- Ajusta el recuadro arrastrando sobre la zona del subtítulo. Pulsa Leer subtítulo.
+- Revisa y, si hace falta, corrige el texto reconocido. Pulsa Hacer palabras seleccionables después de editarlo.
+- Toca una palabra o escribe una expresión concreta. Guarda su traducción, IPA y estado en el vocabulario habitual.
+- La ficha conserva el enlace del vídeo y el momento indicado cuando hay un vídeo asociado. Si has tomado una captura en otro momento, corrige manualmente el campo de tiempo.
+- La captura es temporal: no se almacena en la biblioteca, no se envía al motor OCR externo. Los datos del motor OCR están en la carpeta ocr. La traducción automática sí puede enviar las palabras o el texto solicitado a los proveedores existentes del lector.
+- Si no se puede reconocer el subtítulo o no puedes capturar pantalla, escribe directamente la palabra o el subtítulo en el campo de consulta.
+- El motor OCR necesita la página servida por HTTPS (GitHub Pages), no únicamente abrir index.html desde archivos locales. Su primera carga descarga los archivos locales incluidos; cuando estén almacenados en caché, pueden reutilizarse sin conexión, sujeto al espacio y la política del navegador.
+- El reproductor YouTube y la importación automática de subtítulos siguen dependiendo de la disponibilidad y permisos de YouTube.
+
+Pruebas: reconocimiento real con una captura de ejemplo y guardado de palabra, enlace al tiempo, diseño responsive y modo oscuro en Chromium. Pendiente verificar la captura de pantalla directa y el OCR en un iPad físico y el despliegue real.
+
+Conserva las licencias y la carpeta ocr; el paquete incluye el motor Tesseract.js y los datos de inglés.

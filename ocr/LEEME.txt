@@ -1,0 +1,6 @@
+Motor OCR local: Tesseract.js 6.0.1, tesseract.js-core 6.x (LSTM y SIMD LSTM) y datos de inglés 4.0.0_best_int de @tesseract.js-data/eng 1.0.0.
+Fuentes: https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+https://github.com/naptha/tessdata
+Datos de inglés derivados de Tesseract tessdata_best (Apache-2.0): https://github.com/tesseract-ocr/tessdata_best
+Licencias de los componentes en esta carpeta. No se envían imágenes a servidores de reconocimiento.
